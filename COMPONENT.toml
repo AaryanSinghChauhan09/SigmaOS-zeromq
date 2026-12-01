@@ -3,7 +3,7 @@ name = "SigmaOS-zeromq"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "SigmaOS ZeroMQ messaging integration component (Messaging)"
 upstream = []
 
 [contract]
