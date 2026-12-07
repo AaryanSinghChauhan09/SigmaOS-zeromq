@@ -119,10 +119,7 @@ impl SigmaMQ {
         let msg_id = message.message_id.clone();
         self.messages.insert(msg_id.clone(), message);
 
-        self.queue_messages
-            .entry(queue)
-            .or_insert_with(Vec::new)
-            .push(msg_id);
+        self.queue_messages.entry(queue).or_default().push(msg_id);
 
         self.message_counter += 1;
         Ok(())
