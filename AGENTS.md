@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-zeromq
+# AGENTS.md — SigmaOS-zeromq
 
 Machine-readable rules for AI agents working in this repository.
 
