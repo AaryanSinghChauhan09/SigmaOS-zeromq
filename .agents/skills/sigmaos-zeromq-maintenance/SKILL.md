@@ -1,6 +1,6 @@
 ---
 name: sigmaos-zeromq-maintenance
-description: Maintain SigmaOS-zeromq (system): SigmaOS ZeroMQ messaging integration component (Messaging)
+description: "Maintain SigmaOS-zeromq (system): SigmaOS ZeroMQ messaging integration component (Messaging)"
 ---
 
 # SigmaOS-zeromq Maintenance & Parity Skill
