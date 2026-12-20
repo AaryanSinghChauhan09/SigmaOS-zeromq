@@ -1,6 +1,6 @@
 # SigmaOS-zeromq
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS ZeroMQ messaging integration component (Messaging).
 
 - **Category:** Messaging
 - **Engine:** messaging
