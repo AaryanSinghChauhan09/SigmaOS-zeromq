@@ -4,7 +4,7 @@ SigmaOS ZeroMQ messaging integration component (Messaging)
 
 ## Overview
 
-`SigmaOS-zeromq` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-zeromq` — SigmaOS ZeroMQ messaging integration component (Messaging). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
