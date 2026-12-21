@@ -7,7 +7,7 @@ description = "SigmaOS ZeroMQ messaging integration component (Messaging)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-zeromq"]
 depends_on = []
 
 [maturity]
