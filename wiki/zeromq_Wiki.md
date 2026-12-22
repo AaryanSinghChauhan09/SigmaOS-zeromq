@@ -4,7 +4,7 @@ SigmaOS ZeroMQ messaging integration component (Messaging)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-zeromq`
 - **Maturity:** Implemented
 - **Language:** rust
 
