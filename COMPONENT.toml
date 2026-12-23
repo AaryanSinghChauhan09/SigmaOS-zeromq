@@ -4,6 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 description = "SigmaOS ZeroMQ messaging integration component (Messaging)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
