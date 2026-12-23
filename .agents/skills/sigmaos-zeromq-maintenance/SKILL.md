@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-zeromq` code, tests, manifests, or do
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmamq" |
+| **Provides** | "sigmaos-zeromq" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
