@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-zeromq
-- **Description:** SigmaOS ZeroMQ messaging integration component (Messaging)
+- **Description:** ZeroMQ messaging integration component (Messaging)
 - **Implementation:** Rust — 3 source file(s), ~558 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: expand stub docs/README.md with wiki pointer (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
